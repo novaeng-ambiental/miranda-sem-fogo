@@ -30,7 +30,7 @@
       { src: 'assets/img/posts/enquanto-2.webp', t: 'Face 2 · Povos indígenas', alt: 'Enquanto você reclama da fumaça… comunidades indígenas podem estar protegendo suas casas, seu território e sua história. Brigadistas na fumaça.', c: 'Foto: Airton Pereira Sebastião / Prevfogo-Ibama (CC BY-SA 2.0).' },
       { src: 'assets/img/posts/enquanto-3.webp', t: 'Face 3 · Biodiversidade', alt: 'Enquanto o fogo avança… espécies da fauna, da flora e da funga podem desaparecer. Onça-pintada na beira da água.', c: 'Foto: Canva.' },
       { src: 'assets/img/posts/enquanto-4.webp', t: 'Face 4 · Futuro', alt: 'Enquanto um descuido dura segundos… a recuperação do Pantanal pode levar décadas. Broto verde em mata queimada.', c: 'Imagem ilustrativa gerada por IA.' },
-      { src: 'assets/img/posts/enquanto-5.webp', t: 'Face 5 · Responsabilidade', alt: 'Enquanto muitos esperam que alguém resolva… a prevenção começa com cada um de nós. Pequenas atitudes podem evitar grandes perdas. Linha de fogo na floresta vista do alto.', c: 'Foto: Bruno Kelly / Amazônia Real (12/08/2020, CC BY 2.0).' },
+      { src: 'assets/img/posts/enquanto-5.webp', t: 'Face 5 · Responsabilidade', alt: 'Enquanto muitos esperam que alguém resolva… a prevenção começa com cada um de nós. Pequenas atitudes podem evitar grandes perdas. Linha de fogo na floresta vista do alto.', c: 'Foto: Bruno Kelly / Amazônia Real (CC BY 2.0).' },
       { src: 'assets/img/posts/enquanto-6.webp', t: 'Face 6 · Canais de denúncia', alt: 'Ao identificar um foco de incêndio, acione imediatamente os contatos: Corpo de Bombeiros 193, Polícia Militar 190, Defesa Civil Estadual (67) 99607-1525, Disque Denúncia Estadual 181, Prefeitura de Miranda (67) 3242-1508.', c: 'Arte da campanha.' }
     ],
     causas: [
