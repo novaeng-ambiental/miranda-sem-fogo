@@ -23,23 +23,14 @@
     });
   });
 
-  /* ---------- carrosséis ---------- */
+  /* ---------- fotos dos registros ---------- */
   var GALERIAS = {
-    enquanto: [
-      { src: 'assets/img/posts/enquanto-1.webp', t: 'Face 1 · Fauna', alt: 'Enquanto você reclama da fumaça… eles fogem para sobreviver. Araras voando sobre área em chamas.', c: 'Imagem ilustrativa (montagem com IA). Fotos: Bruno Kelly / Amazônia Real (CC BY 2.0) e Thays Natani Silva dos Santos (CC BY-SA 4.0), adaptadas. Licença: CC BY-SA 4.0.' },
-      { src: 'assets/img/posts/enquanto-2.webp', t: 'Face 2 · Povos indígenas', alt: 'Enquanto você reclama da fumaça… comunidades indígenas podem estar protegendo suas casas, seu território e sua história. Brigadistas na fumaça.', c: 'Foto: Airton Pereira Sebastião / Prevfogo-Ibama (CC BY-SA 2.0).' },
-      { src: 'assets/img/posts/enquanto-3.webp', t: 'Face 3 · Biodiversidade', alt: 'Enquanto o fogo avança… espécies da fauna, da flora e da funga podem desaparecer. Onça-pintada na beira da água.', c: 'Foto: Canva.' },
-      { src: 'assets/img/posts/enquanto-4.webp', t: 'Face 4 · Futuro', alt: 'Enquanto um descuido dura segundos… a recuperação do Pantanal pode levar décadas. Broto verde em mata queimada.', c: 'Imagem ilustrativa gerada por IA.' },
-      { src: 'assets/img/posts/enquanto-5.webp', t: 'Face 5 · Responsabilidade', alt: 'Enquanto muitos esperam que alguém resolva… a prevenção começa com cada um de nós. Pequenas atitudes podem evitar grandes perdas. Linha de fogo na floresta vista do alto.', c: 'Foto: Bruno Kelly / Amazônia Real (CC BY 2.0).' },
-      { src: 'assets/img/posts/enquanto-6.webp', t: 'Face 6 · Canais de denúncia', alt: 'Ao identificar um foco de incêndio, acione imediatamente os contatos: Corpo de Bombeiros 193, Polícia Militar 190, Defesa Civil Estadual (67) 99607-1525, Disque Denúncia Estadual 181, Prefeitura de Miranda (67) 3242-1508.', c: 'Arte da campanha.' }
-    ],
-    causas: [
-      { src: 'assets/img/posts/fogo-destroi-1.webp', t: 'Face 1 · Abertura', alt: 'O fogo destrói, mas você pode ajudar a prevenir. Entenda as causas e saiba como evitar incêndios.', c: 'Foto: Canva.' },
-      { src: 'assets/img/posts/fogo-destroi-2.webp', t: 'Face 2 · O clima', alt: 'O clima pode favorecer a propagação dos incêndios: seca e vegetação ressecada, ventos intensos, baixa umidade do ar. Nessas condições, o risco é ainda maior.', c: 'Foto: Canva.' },
-      { src: 'assets/img/posts/fogo-destroi-3.webp', t: 'Face 3 · As atitudes', alt: 'Mas o fogo também pode começar com nossas atitudes: bitucas jogadas na vegetação, queima de lixo, folhas e galhos, fogo próximo à vegetação. Um descuido pode causar um grande incêndio.', c: 'Foto: Canva.' },
-      { src: 'assets/img/posts/fogo-destroi-4.webp', t: 'Face 4 · Como evitar', alt: 'Como evitar? A prevenção começa com você: não jogue bitucas na vegetação, não queime lixo, folhas ou galhos, respeite as restrições ao uso do fogo, mantenha terrenos e quintais limpos. Cada atitude conta.', c: 'Foto: Canva.' },
-      { src: 'assets/img/posts/fogo-destroi-5.webp', t: 'Face 5 · A lei', alt: 'Queimar lixo é proibido! Em Miranda, a queima de lixo, folhas, galhos e outros resíduos vegetais é proibida em todo o município. Na cidade e no campo, a lei deve ser respeitada. Lei Complementar Municipal nº 110/2021, art. 14, § 2º, III.', c: 'Foto: Canva.' },
-      { src: 'assets/img/posts/fogo-destroi-6.webp', t: 'Face 6 · Canais de denúncia', alt: 'Viu fogo? Aja rápido. Ligue 193, Corpo de Bombeiros. Canais de denúncia: Corpo de Bombeiros 193, Polícia Militar 190, WhatsApp Defesa Civil MS (67) 99607-1525, Disque Denúncia Estadual 181, Prefeitura de Miranda (67) 3242-1508.', c: 'Arte da campanha.' }
+    registros: [
+      { src: 'assets/img/registros/escola-1.webp', t: 'Entrega na escola', alt: 'Estudantes seguram os folders abertos na frente do rosto, na sala de aula, ao lado de uma mulher da equipe' },
+      { src: 'assets/img/registros/escola-2.webp', t: 'Leitura do folder em sala de aula', alt: 'Estudantes sentados nas carteiras mostram o folder aberto, com uma mulher da equipe em pé ao fundo' },
+      { src: 'assets/img/registros/escola-3.webp', t: 'Turma com o folder', alt: 'Quatro estudantes leem o folder nas carteiras, com uma mulher da equipe agachada ao lado' },
+      { src: 'assets/img/registros/agraer.webp', t: 'Entrega na Agraer', alt: 'Servidora da Agraer, sentada à mesa, segura dois maços de folders da campanha' },
+      { src: 'assets/img/registros/recepcao.webp', t: 'Folders na recepção', alt: 'Homem com camiseta do município de Miranda segura vários folders da campanha, em frente a uma porta com a placa Recepção' }
     ],
     pecas: [
       { src: 'assets/img/pecas/folder-externo.webp', t: 'Folder tríptico, lado externo', alt: 'Folder tríptico, lado externo', c: 'Fotos: Airton Pereira Sebastião / Prevfogo-Ibama (CC BY-SA 2.0); Charles J. Sharp (CC BY-SA 4.0).' },
@@ -47,18 +38,6 @@
       { src: 'assets/img/pecas/cartaz-a3.webp', t: 'Cartaz A3', alt: 'Cartaz A3', c: 'Fotos: Charles J. Sharp (CC BY-SA 4.0); Airton Pereira Sebastião / Prevfogo-Ibama (CC BY-SA 2.0).' }
     ]
   };
-
-  function montarCarrossel(id, nome) {
-    var el = document.getElementById(id);
-    if (!el) return;
-    el.innerHTML = GALERIAS[nome].map(function (g, i) {
-      return '<figure><button type="button" data-lupa="' + nome + '" data-i="' + i + '" aria-label="Ampliar: ' + g.t + '">' +
-        '<img src="' + g.src + '" alt="' + g.alt.replace(/"/g, '&quot;') + '" width="1080" height="1350" decoding="async"></button>' +
-        '<figcaption><b>' + g.t + '</b>' + (g.c || '') + '</figcaption></figure>';
-    }).join('');
-  }
-  montarCarrossel('carrossel-enquanto', 'enquanto');
-  montarCarrossel('carrossel-causas', 'causas');
 
   /* ---------- lupa ---------- */
   var lupa = document.getElementById('lupa');

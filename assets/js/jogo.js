@@ -13,7 +13,7 @@
         { t: 'Junto tudo num canto e ponho fogo. É rápido e o quintal fica limpo.', certo: false },
         { t: 'Junto tudo, mas não queimo. Mantenho o quintal limpo sem usar fogo.', certo: true }
       ],
-      explica: 'Em Miranda, a queima de lixo, folhas, galhos e outros resíduos vegetais é proibida em todo o município. Manter terrenos e quintais limpos, sem fogo, é uma das formas de evitar incêndios.',
+      explica: 'Em Miranda, a queima de resíduos, folhas e galhos é proibida em todo o município. Manter terrenos e quintais limpos, sem fogo, é uma das formas de evitar incêndios.',
       fonte: 'Carrossel “O fogo destrói”; Lei Complementar Municipal nº 110/2021, art. 14, § 2º, III.',
       enquanto: ['Enquanto o fogo avança…', 'espécies da fauna, da flora e da funga podem desaparecer.'],
       infracao: 'Queima de folhas e galhos no quintal',
@@ -21,15 +21,15 @@
     },
     {
       mes: 'Julho',
-      texto: 'No sítio, o <b>lixo de casa</b> acumulou e ainda falta para a coleta passar.',
+      texto: 'No sítio, o <b>resíduo de casa</b> acumulou e ainda falta para a coleta passar.',
       opcoes: [
-        { t: 'Queimo o lixo num tambor no fundo do terreno.', certo: false },
-        { t: 'Não queimo. Queimar lixo é proibido, na cidade e no campo.', certo: true }
+        { t: 'Queimo o resíduo num tambor no fundo do terreno.', certo: false },
+        { t: 'Não queimo. Queimar resíduo é proibido, na cidade e no campo.', certo: true }
       ],
-      explica: 'A lei federal proíbe queimar resíduos a céu aberto ou em recipientes, instalações e equipamentos não licenciados. A queima de lixo doméstico está entre as causas recorrentes de incêndio na estiagem.',
+      explica: 'A lei federal proíbe queimar resíduos a céu aberto ou em recipientes, instalações e equipamentos não licenciados. A queima de resíduo doméstico está entre as causas recorrentes de incêndio na estiagem.',
       fonte: 'Lei nº 12.305/2010, art. 47, III; cartaz e projeto da campanha.',
-      enquanto: ['Enquanto você sente o cheiro da fumaça…', 'comunidades indígenas podem estar protegendo suas casas, seu território e sua história.'],
-      infracao: 'Queima de lixo doméstico em tambor',
+      enquanto: ['Enquanto você reclama da fumaça…', 'comunidades indígenas podem estar protegendo suas casas, seu território e sua história.'],
+      infracao: 'Queima de resíduo doméstico em tambor',
       base: 'Lei nº 12.305/2010, art. 47, III'
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       mes: 'Outubro',
-      texto: 'Um terreno do seu bairro <b>vive sendo queimado com lixo</b>.',
+      texto: 'Um terreno do seu bairro <b>vive tendo resíduo queimado</b>.',
       opcoes: [
         { t: 'Não é problema meu. Alguém vai resolver.', certo: false },
         { t: 'Denuncio: Disque Denúncia Estadual, 181, ou Prefeitura de Miranda, (67) 3242-1508.', certo: true }
@@ -722,7 +722,7 @@
             '</ol></div>' +
             '<div class="multa__bloco multa__resultado"><p class="multa__rot">Resultado</p>' + r.nota + r.linha + r.msg + '</div>' +
             r.enquanto +
-            '<p class="multa__aviso">Notificação educativa do jogo, sem valor legal. Na vida real, a queima de lixo, folhas e galhos é proibida em Miranda, e cada descuido pode virar um incêndio.</p>' +
+            '<p class="multa__aviso">Notificação educativa do jogo, sem valor legal. Na vida real, a queima de resíduos, folhas e galhos é proibida em Miranda, e cada descuido pode virar um incêndio.</p>' +
             r.acoes +
           '</div>' +
         '</article>';
